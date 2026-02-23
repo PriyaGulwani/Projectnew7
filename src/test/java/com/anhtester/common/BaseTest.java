@@ -46,6 +46,7 @@ public class BaseTest extends CommonPageCMS {
       } else {
          driver.manage().window().maximize();
 		  System.out.println("window Max");
+		  
       }
       DriverManager.setDriver(driver);
       return DriverManager.getDriver();
